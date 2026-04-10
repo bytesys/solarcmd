@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
+    <title>SolarCMD</title>
+    <link href="https://solarcmd.com/feed.xml" rel="self" />
+    <link href="https://solarcmd.com" />
+    <updated>2026-04-10T21:03:02+02:00</updated>
+    <author>
+        <name>SolarCMD Editorial</name>
+    </author>
+    <id>https://solarcmd.com</id>
+
+    <entry>
+        <title>Solar Energy Systems, PV Tools &amp; Monitoring Workflows</title>
+        <author>
+            <name>SolarCMD Editorial</name>
+        </author>
+        <link href="https://solarcmd.com/solar-energy-systems-pv-tools-and-monitoring-workflows.html"/>
+        <id>https://solarcmd.com/solar-energy-systems-pv-tools-and-monitoring-workflows.html</id>
+
+        <updated>2026-04-10T21:03:02+02:00</updated>
+            <summary type="html">
+                <![CDATA[
+                    Explore practical guides to solar energy systems, photovoltaic technology, inverters, monitoring tools, and the workflows behind modern solar infrastructure. SolarCMD covers photovoltaic systems, inverters, monitoring platforms, and practical workflows for understanding the tools, software, and infrastructure behind modern solar energy. ## What SolarCMD covers **Solar&hellip;
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                <p>Explore practical guides to solar energy systems, photovoltaic technology, inverters, monitoring tools, and the workflows behind modern solar infrastructure.<br><br>SolarCMD covers photovoltaic systems, inverters, monitoring platforms, and practical workflows for understanding the tools, software, and infrastructure behind modern solar energy.<br><br>## What SolarCMD covers<br><br>**Solar Energy**<br>Photovoltaic systems, panel technology, system design, production behavior, and modern solar deployment trends.<br><br>**PV Technology**<br>Modules, inverters, performance optimization, solar analytics, and the technical stack behind real-world solar systems.<br><br>**Monitoring Tools**<br>Dashboards, data logging, alerts, monitoring platforms, and the software used to track solar performance.<br><br>**Infrastructure**<br>Residential, commercial, and utility-scale systems, along with the hardware and digital tools that support solar operations.<br><br>**Automation**<br>Scripts, command-line tools, reporting workflows, and automations for solar data, monitoring, and system analysis.<br><br>Read more</p>
+            ]]>
+        </content>
+    </entry>
+</feed>

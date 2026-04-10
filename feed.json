@@ -1,0 +1,27 @@
+{
+    "version": "https://jsonfeed.org/version/1",
+    "title": "SolarCMD",
+    "description": "",
+    "home_page_url": "https://solarcmd.com",
+    "feed_url": "https://solarcmd.com/feed.json",
+    "user_comment": "",
+    "author": {
+        "name": "SolarCMD Editorial"
+    },
+    "items": [
+        {
+            "id": "https://solarcmd.com/solar-energy-systems-pv-tools-and-monitoring-workflows.html",
+            "url": "https://solarcmd.com/solar-energy-systems-pv-tools-and-monitoring-workflows.html",
+            "title": "Solar Energy Systems, PV Tools &amp; Monitoring Workflows",
+            "summary": "Explore practical guides to solar energy systems, photovoltaic technology, inverters, monitoring tools, and the workflows behind modern solar infrastructure. SolarCMD covers photovoltaic systems, inverters, monitoring platforms, and practical workflows for understanding the tools, software, and infrastructure behind modern solar energy. ## What SolarCMD covers **Solar&hellip;",
+            "content_html": "<p>Explore practical guides to solar energy systems, photovoltaic technology, inverters, monitoring tools, and the workflows behind modern solar infrastructure.<br><br>SolarCMD covers photovoltaic systems, inverters, monitoring platforms, and practical workflows for understanding the tools, software, and infrastructure behind modern solar energy.<br><br>## What SolarCMD covers<br><br>**Solar Energy**<br>Photovoltaic systems, panel technology, system design, production behavior, and modern solar deployment trends.<br><br>**PV Technology**<br>Modules, inverters, performance optimization, solar analytics, and the technical stack behind real-world solar systems.<br><br>**Monitoring Tools**<br>Dashboards, data logging, alerts, monitoring platforms, and the software used to track solar performance.<br><br>**Infrastructure**<br>Residential, commercial, and utility-scale systems, along with the hardware and digital tools that support solar operations.<br><br>**Automation**<br>Scripts, command-line tools, reporting workflows, and automations for solar data, monitoring, and system analysis.<br><br>Read more</p>",
+            "author": {
+                "name": "SolarCMD Editorial"
+            },
+            "tags": [
+            ],
+            "date_published": "2026-04-10T21:03:02+02:00",
+            "date_modified": "2026-04-10T21:03:02+02:00"
+        }
+    ]
+}
